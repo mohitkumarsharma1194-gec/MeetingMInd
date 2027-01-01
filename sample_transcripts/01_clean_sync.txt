@@ -1,0 +1,5 @@
+Aarav: Quick sprint sync for the campus analytics portal. We decided to move the demo day to March 14.
+Meera: Sounds good. I will finish the login validation fix by Wednesday.
+Aarav: Great. I will share the updated slide deck with the faculty reviewer by Thursday evening.
+Dev: I will prepare the sample CSV export guide by Friday at 11 AM.
+Meera: We also decided to freeze new UI features after Thursday so testing stays smooth.
